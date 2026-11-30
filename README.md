@@ -212,13 +212,13 @@ Heart Disease Dataset/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/jamesarthur1-a11y/Healthcare-Data-Analysis.git
 ```
 
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd <YOUR_PROJECT_FOLDER>
+cd Healthcare-Data-Analysis
 ```
 
 ### Step 3: Create a Virtual Environment
