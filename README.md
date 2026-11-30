@@ -1,4 +1,3 @@
-:::writing{variant="document" id="63821"}
 # Heart Disease Data Analysis & Statistical Investigation
 
 ## 1. Project Overview
@@ -26,6 +25,8 @@ The project is designed to demonstrate practical Data Analyst skills using Pytho
 **Source:** UCI Machine Learning Repository
 
 **Dataset URL:** https://archive.ics.uci.edu/dataset/45/heart+disease
+
+The original dataset is included in `data/heart_disease.csv`, so the notebook can run from the repository without downloading the data again.
 
 | Description | Value |
 |---|---:|
@@ -201,7 +202,7 @@ Heart Disease Dataset/
 │   └── Heart Disease Dataset.ipynb
 │
 ├── images/
-│
+│   └── .gitkeep
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -241,13 +242,13 @@ Windows PowerShell:
 pip install -r requirements.txt
 ```
 
-### Step 6: Launch Jupyter Notebook
+### Step 6: Launch JupyterLab
 
 ```bash
-jupyter notebook
+jupyter lab
 ```
 
-Open the notebook inside the `notebooks/` folder to explore the analysis.
+Open `notebooks/Heart Disease Dataset.ipynb` and run the cells from top to bottom. The notebook reads the dataset from `data/heart_disease.csv` using a relative path, so keep the repository folder structure unchanged.
 
 ## 13. Author
 
@@ -261,4 +262,3 @@ This project was developed as part of a practical Data Analytics learning and po
 - Pandas Documentation: https://pandas.pydata.org/docs/
 - SciPy Documentation: https://docs.scipy.org/doc/scipy/
 - Seaborn Documentation: https://seaborn.pydata.org/
-:::
