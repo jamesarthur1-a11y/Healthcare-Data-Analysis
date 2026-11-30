@@ -6,7 +6,7 @@ This project explores the UCI Heart Disease dataset to investigate patterns and 
 
 The analysis focuses on data cleaning, exploratory data analysis (EDA), statistical hypothesis testing, and interpretation of findings.
 
-The project is designed to demonstrate practical Data Analyst skills using Python, Pandas, visualization libraries, and statistical methods.
+The project demonstrates practical Data Analyst skills using Python, Pandas, data visualization, and statistical methods.
 
 ## 2. Project Objectives
 
@@ -56,7 +56,6 @@ For binary analysis, a derived target variable named `heart_disease` was created
 - Seaborn
 - SciPy
 - Statsmodels
-- Scikit-learn
 
 ## 5. Data Cleaning & Preparation
 
@@ -82,6 +81,7 @@ After cleaning:
 The EDA investigated the following areas:
 
 ### 6.1 Univariate Analysis
+
 - Age distribution
 - Gender distribution
 - Numerical variable distributions
@@ -89,6 +89,7 @@ The EDA investigated the following areas:
 - Heart disease target distribution
 
 ### 6.2 Bivariate Analysis
+
 - Numerical variables compared with heart disease status
 - Categorical variables compared with heart disease status
 - Correlation analysis
@@ -110,6 +111,42 @@ The strongest observed correlations were:
 
 These results indicate associations, not causal relationships.
 
+### 6.4 Visualization Gallery
+
+The following selected visualizations summarize important patterns identified during the exploratory analysis.
+
+**1. Heart Disease Target Distribution**
+
+![Heart Disease Target Distribution](images/target_distribution.png)
+
+**2. Patient Distribution by Age Group**
+
+![Patient Distribution by Age Group](images/age_group_distribution.png)
+
+**3. Numerical Variable Distributions**
+
+![Numerical Variable Distributions](images/numerical_distributions.png)
+
+**4. Numerical Variable Boxplots**
+
+![Numerical Variable Boxplots](images/numerical_boxplots.png)
+
+**5. Spearman Correlation Heatmap**
+
+![Spearman Correlation Heatmap](images/spearman_correlation_heatmap.png)
+
+**6. Chest Pain Type vs. Heart Disease**
+
+![Chest Pain Type vs Heart Disease](images/chest_pain_vs_heart_disease.png)
+
+**7. Age Group vs. Heart Disease**
+
+![Age Group vs Heart Disease](images/age_group_vs_heart_disease.png)
+
+**8. Exercise-Induced Angina vs. Heart Disease**
+
+![Exercise-Induced Angina vs Heart Disease](images/exercise_angina_vs_heart_disease.png)
+
 ## 7. Statistical Analysis
 
 Statistical hypothesis testing was conducted to investigate whether observed differences and associations were statistically significant.
@@ -119,6 +156,7 @@ Statistical hypothesis testing was conducted to investigate whether observed dif
 Used to examine associations between categorical variables and binary heart disease status.
 
 Examples included:
+
 - Chest pain type vs. heart disease
 - Gender vs. heart disease
 - Resting ECG vs. heart disease
@@ -133,6 +171,7 @@ Monte Carlo simulation was used for the Resting ECG comparison because of sparse
 Used to compare numerical variable distributions between patients with and without heart disease.
 
 Variables examined:
+
 - Age
 - Resting blood pressure (`trestbps`)
 - Cholesterol (`chol`)
@@ -202,7 +241,15 @@ Heart Disease Dataset/
 │   └── Heart Disease Dataset.ipynb
 │
 ├── images/
-│   └── .gitkeep
+│   ├── target_distribution.png
+│   ├── age_group_distribution.png
+│   ├── numerical_distributions.png
+│   ├── numerical_boxplots.png
+│   ├── spearman_correlation_heatmap.png
+│   ├── chest_pain_vs_heart_disease.png
+│   ├── age_group_vs_heart_disease.png
+│   └── exercise_angina_vs_heart_disease.png
+│
 ├── .gitignore
 ├── requirements.txt
 └── README.md
@@ -230,6 +277,12 @@ python -m venv .venv
 
 ### Step 4: Activate the Virtual Environment
 
+Git Bash:
+
+```bash
+source .venv/Scripts/activate
+```
+
 Windows PowerShell:
 
 ```powershell
@@ -255,6 +308,8 @@ Open `notebooks/Heart Disease Dataset.ipynb` and run the cells from top to botto
 **Data Analysis Portfolio Project**
 
 This project was developed as part of a practical Data Analytics learning and portfolio development journey.
+
+[GitHub Profile](https://github.com/jamesarthur1-a11y)
 
 ## 14. References
 
